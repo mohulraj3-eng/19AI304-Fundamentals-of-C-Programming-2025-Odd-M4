@@ -1,4 +1,4 @@
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd-M4
+<img width="1456" height="731" alt="image" src="https://github.com/user-attachments/assets/6a02214d-65aa-4851-a992-3e00eb839e7f" /># 19AI304-Fundamentals-of-C-Programming-2025-Odd-M4
 # IAPR-4- Module 4 - FoC
 ## 7. Implementation of Functions.
 ## 8. Implementation of passing parameters.
@@ -41,7 +41,11 @@
 ### Step 14: 
   Stop
 # Program:
+<img width="1462" height="742" alt="image" src="https://github.com/user-attachments/assets/647c6c0b-16bc-4094-ba57-d8a6d56b2ee2" />
+
 # Output:
+<img width="1462" height="742" alt="image" src="https://github.com/user-attachments/assets/71d7c6b8-1df6-4e30-a7de-bfb38462e106" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -89,7 +93,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 13: 
   Stop
 # Program:
+<img width="1467" height="737" alt="image" src="https://github.com/user-attachments/assets/ce1d555a-f2bc-4210-9526-78eb75001cc5" />
+
 # Output:
+<img width="1467" height="737" alt="image" src="https://github.com/user-attachments/assets/4fbe9ec8-f57b-4acc-91f9-3cf0d4a53225" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -137,7 +145,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11: 
  Stop
 # Program:
+<img width="1456" height="731" alt="image" src="https://github.com/user-attachments/assets/300156a0-7764-49f7-937a-f0b61dd46dac" />
+
 # Output:
+<img width="1456" height="731" alt="image" src="https://github.com/user-attachments/assets/ba9922f3-d8f2-4c8e-9d19-5dce1c16e37a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -185,7 +197,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7: 
   Stop
 # Program:
+<img width="1460" height="737" alt="image" src="https://github.com/user-attachments/assets/09197150-cf9c-47f4-8614-d4317855dbeb" />
+
 # Output:
+<img width="1460" height="737" alt="image" src="https://github.com/user-attachments/assets/37ffc567-1f4f-490f-88e9-14b4db9a2943" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -220,7 +236,11 @@ To build a C program to convert a string as described above, using a user-define
 ### Step 6: 
  Stop
 # Program:
+<img width="1457" height="737" alt="image" src="https://github.com/user-attachments/assets/2e50c1ea-6c7c-4852-af64-88ce711c3c6c" />
+
 # Output:
+<img width="1457" height="737" alt="image" src="https://github.com/user-attachments/assets/7c7932dd-e207-4a7b-84d5-320de7e6a2e7" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
